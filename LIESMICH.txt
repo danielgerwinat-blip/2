@@ -1,0 +1,20 @@
+Coworkers VR – Web-App für Handy-VR-Brillen (Cardboard)
+
+Installation (einmalig):
+1. Alle Dateien dieses Ordners auf einen Webserver mit https hochladen
+   (z. B. GitHub Pages, Netlify Drop, eigener Vereins-Webspace).
+   Wichtig: https ist Pflicht – sonst liefern die Handysensoren keine Daten.
+2. Die Adresse auf dem Handy öffnen.
+   Android/Chrome: „App installieren“ bzw. Menü → „Zum Startbildschirm hinzufügen“.
+   iPhone/Safari: Teilen → „Zum Home-Bildschirm“.
+3. Danach startet die App im Vollbild vom Home-Bildschirm und funktioniert auch offline.
+
+Schnellster Weg ohne eigenen Server: https://app.netlify.com/drop öffnen und den
+ganzen Ordner in das Fenster ziehen – Netlify gibt dir sofort eine https-Adresse.
+
+Bedienung:
+- Handy quer in die Brille, „Los geht’s“ tippen.
+- Auswahl: 2 Sekunden auf eine Schaltfläche schauen (oder Brillen-Knopf).
+- Am Einsatzort: auf der Stelle gehen → du läufst in Blickrichtung.
+  Empfindlichkeit auf dem Startbildschirm einstellen und mit dem Schrittzähler testen.
+- Blick nach unten: Menü mit „Zurück zum Menü“ und „Beenden“.
